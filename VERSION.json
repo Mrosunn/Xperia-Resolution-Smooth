@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "2028ec786843672c4a67315e6d61d0e5d53319d9b38ef5414c363b5850289bc2",
+    "Xperia-Resolution-Smooth-1.2-smooth.33-kit.zip": "555e85fb76e4c496a61e77f663a3e0f82478d30a5c54612caa0a703534692152",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "xyz.cirno.pdx234.resolution_sup",
+  "project": "Xperia-Resolution-Smooth",
+  "version": "1.2-smooth.33"
+}
